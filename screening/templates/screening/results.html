@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'screening/css/style.css' %}?v=2">
+
+</head>
+
+<body>
+
+<div class="main-container">
+    <div class="card">
+
+        <h2>Candidate Ranking</h2>
+
+        <table>
+            <tr>
+                <th>Rank</th>
+                <th>Resume</th>
+                <th>Score</th>
+            </tr>
+
+            {% for r in results %}
+            <tr class="{% if forloop.first %}top{% endif %}">
+                <td>{{ forloop.counter }}</td>
+                <td>{{ r.filename }}</td>
+                <td>{{ r.score }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <br>
+        <a href="/upload/"><button>Try Again</button></a>
+
+    </div>
+</div>
+
+</body>
+</html>

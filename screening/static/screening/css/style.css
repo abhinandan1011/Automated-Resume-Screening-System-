@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Bigger container */
+.card {
+    width: 700px;   /* increased size */
+    max-width: 90%;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* Heading */
+h1, h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Form spacing */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+label {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+/* Modern input fields */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+
+    border-radius: 8px;
+    border: 1px solid #ddd;
+
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Focus effect */
+input:focus, textarea:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102,126,234,0.5);
+    outline: none;
+}
+
+/* File input spacing */
+input[type="file"] {
+    padding: 5px;
+}
+
+/* Button */
+button {
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    color: white;
+
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover */
+button:hover {
+    transform: scale(1.03);
+}
+
+/* Links */
+a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: 500;
+}

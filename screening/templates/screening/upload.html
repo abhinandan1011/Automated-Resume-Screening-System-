@@ -1,0 +1,39 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload</title>
+    <link rel="stylesheet" href="{% static 'screening/css/style.css' %}?v=2">
+
+</head>
+<body>
+
+<div class="main-container">
+    <div class="card">
+        <div style="text-align: right;">
+    <a href="{% url 'logout' %}" style="text-decoration:none;">
+        <button style="background:red;">Logout</button>
+    </a>
+</div>
+
+
+        <h1>Automated Resume Screening</h1>
+        <p>Upload resumes and get instant ranking based on job description</p>
+
+        <form method="POST" action="{% url 'results' %}" enctype="multipart/form-data">
+            {% csrf_token %}
+
+            <label>Job Description:</label>
+            <textarea name="job_description" rows="5" placeholder="Paste job description here"></textarea>
+
+            <label>Upload Resumes (PDF):</label>
+            <input type="file" name="resumes" multiple>
+
+            <button type="submit">Submit</button>
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>
